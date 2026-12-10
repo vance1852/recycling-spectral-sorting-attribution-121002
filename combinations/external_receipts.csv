@@ -1,0 +1,13 @@
+channel,credit_key,earliest_frame,latest_frame,private_assignment,mass_low,mass_high
+0,account-0,1,4,accepted,105,238
+1,account-0,2,5,accepted,109,236
+0,account-1,3,6,accepted,113,234
+1,account-1,4,7,accepted,117,232
+0,account-2,5,8,accepted,121,230
+1,account-2,6,9,available,125,228
+0,account-3,7,10,available,129,226
+1,account-3,8,11,available,133,224
+0,account-4,9,12,available,137,222
+1,account-4,10,13,available,141,220
+0,account-5,11,14,available,145,218
+1,account-5,12,15,available,149,216

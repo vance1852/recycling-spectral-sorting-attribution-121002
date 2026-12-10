@@ -5,3 +5,6 @@
 `config/calibration_profiles.csv` 与 `board_windows.csv` 给实际支路、光学档位、板号及可比较曝光区间。`archive.csv` 保存旧的结算窗口和已计质量，下一次只能给其范围补证，不能把已计的曝光再累加。`next_lots.csv` 是同一次班次要受理的两个来件，给周期范围、最小试样质量、对混料率的上限、能耗和是否可用单路。`reacquire.csv` 定义候选方案的等待周期、安装占用和机时预算。周期均按运行中真实曝光所在的报告周期计。
 
 `devices/bench.elf` 由实验室合成模拟器构建，只读取本地标准输入，在 Linux x86-64 上运行。随仓库的 Dockerfile 提供 Debian 12、GDB 13.1、CMake 和编译器。可在兼容 Linux 上运行 CMake 后用 CTest 检查来件是否能被原模拟器接受。这两个检查执行的是台架 ELF 的正常输入回放。
+
+
+补来的 `combinations/detector.csv` 给重新读取的有效光谱窗、支路和质量误差范围。`batch_inventory.csv` 是同一班次仍可解释为试样、参考板及重读的来料范围。`external_receipts.csv` 保留可被当前多个窗口共同解释的已记账或可用回执。已记账的信用键在时间窗内只出现一次；真实光样的工作支路必须与账上窗口相容。卷宗中若多个来源同时相容，保留不同归属对两份下游质量承诺的影响。
