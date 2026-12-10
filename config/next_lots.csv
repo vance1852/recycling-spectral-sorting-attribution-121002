@@ -1,0 +1,3 @@
+lot,window_start,window_end,min_valid_sample_mg,cap_mixed_fraction,max_wh,accept_single_lane
+next-P,12,24,1320,0.06,30,1
+next-R,14,28,1560,0.04,24,0

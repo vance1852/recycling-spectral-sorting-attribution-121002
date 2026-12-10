@@ -1,0 +1,9 @@
+record_type,id,lane_id,gain_milli,offset_mg,energy_kj,cycle_overhead_ms,residual_contamination_pct,notes
+PROFILE,101,0,1000,0,4.2,12.0,1.2,Lane 0 base NMC profile
+PROFILE,102,0,1000,0,4.2,12.0,1.2,Lane 0 alternate NMC profile
+PROFILE,201,1,1000,0,4.5,12.0,1.5,Lane 1 base LFP-Cu profile
+PROFILE,202,1,1250,50,5.8,16.5,6.8,Lane 1 shifted gain profile
+PROFILE,203,1,960,10,5.1,14.0,3.4,Lane 1 compensated profile
+DISPOSITION,DISP_ONLINE_RECAL,0,960,10,14.6,38.0,3.4,Online recalibration and reread port masking
+DISPOSITION,DISP_HALT_PURGE,1,1000,0,17.2,43.5,1.1,Halt and zero reference plate purge
+NEXT_BATCH_SLA,BATCH_NEXT_01,0,3600,0,18.0,45.0,4.0,Target 3600mg next batch with energy<=18.0kJ window<=45.0ms contam<=4.0%

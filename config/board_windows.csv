@@ -1,0 +1,5 @@
+lane,profile,reference_board,counts_from,counts_until,spectrum_band,allow_partial
+0,101,R1,0,9,visible,1
+1,201,R1,0,11,infrared,1
+0,102,R2,1,10,visible,1
+1,202,R2,3,10,infrared,0
